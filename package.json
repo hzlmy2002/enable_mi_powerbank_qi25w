@@ -1,0 +1,23 @@
+{
+  "name": "mi-powerbank-hid-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "小米充电宝 Node.js HID 中文诊断工具",
+  "bin": {
+    "mi-powerbank": "./mi-powerbank.js"
+  },
+  "scripts": {
+    "start": "node mi-powerbank.js",
+    "inspect": "node mi-powerbank.js",
+    "list": "node mi-powerbank.js --list",
+    "help": "node mi-powerbank.js --help",
+    "test": "node mi-powerbank.js --self-test"
+  },
+  "dependencies": {
+    "node-hid": "3.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

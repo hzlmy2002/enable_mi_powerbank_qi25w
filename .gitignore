@@ -1,0 +1,13 @@
+# Node.js dependencies
+node_modules/
+
+# npm caches and logs
+.npm/
+.npm-cache/
+npm-debug.log*
+
+# Local diagnostic output
+*.log
+
+# macOS metadata
+.DS_Store
